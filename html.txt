@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анимированный Кубик</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #282c34;
+            margin: 0;
+        }
+
+        .cube {
+            width: 100px;
+            height: 100px;
+            position: relative;
+            transform-style: preserve-3d;
+            animation: rotate 5s infinite linear;
+        }
+
+        .cube div {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            background-color: rgba(255, 255, 255, 0.8);
+            border: 2px solid #fff;
+        }
+
+        .cube div:nth-child(1) {
+            transform: rotateY(0deg) translateZ(50px);
+            background-color: #FF5733;
+        }
+
+        .cube div:nth-child(2) {
+            transform: rotateY(90deg) translateZ(50px);
+            background-color: #33FF57;
+        }
+
+        .cube div:nth-child(3) {
+            transform: rotateY(180deg) translateZ(50px);
+            background-color: #3357FF;
+        }
+
+        .cube div:nth-child(4) {
+            transform: rotateY(-90deg) translateZ(50px);
+            background-color: #FF33A1;
+        }
+
+        .cube div:nth-child(5) {
+            transform: rotateX(90deg) translateZ(50px);
+            background-color: #FFF333;
+        }
+
+        .cube div:nth-child(6) {
+            transform: rotateX(-90deg) translateZ(50px);
+            background-color: #A133FF;
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotateX(0) rotateY(0);
+            }
+            to {
+                transform: rotateX(360deg) rotateY(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cube">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+
+    <script>
+   
+    </script>
+</body>
+</html>
